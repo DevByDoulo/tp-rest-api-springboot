@@ -1,0 +1,21 @@
+# Build
+target/
+*.class
+*.log
+
+# Secrets et configuration locale : jamais versionnés
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+*.local.ps1
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+.DS_Store
